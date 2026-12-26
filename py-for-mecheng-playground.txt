@@ -1,0 +1,4 @@
+Step-by-step guide to learning Python for Mech Eng:
+1. Learn data analysis with Python
+2. Learn how to simulate things
+3. Learn how to make a simulation GUI
